@@ -105,7 +105,7 @@ export default function Footer() {
                 {t("FOOTER.CONTACT_DESC")}
               </p>
               <a
-                href="mailto:hello@immunasina.com"
+                href={`mailto:${t("FOOTER.CONTACT_EMAIL")}`}
                 style={{
                   fontFamily: "'Lato', sans-serif",
                   fontSize: "0.825rem",
