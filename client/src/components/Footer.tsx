@@ -1,5 +1,6 @@
 import { useTranslation } from "react-i18next";
 import { settingsEvent } from "@/lib/analytics";
+import { Instagram, Linkedin } from "lucide-react";
 
 const LOGO_URL = "https://pub-6206b6e3cb7a4d918837c1fff3ffc368.r2.dev/Immunasina%20logo%20short.webp";
 
@@ -115,6 +116,30 @@ export default function Footer() {
               >
                 {t("FOOTER.CONTACT_EMAIL")}
               </a>
+              <div className="flex items-center gap-5">
+                <a
+                  href="https://www.linkedin.com/company/immunasina"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Immunasina on LinkedIn"
+                  className="inline-flex items-center gap-2 transition-colors hover:text-[oklch(0.9_0.1_80)] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4"
+                  style={{ fontFamily: "'Lato', sans-serif", fontSize: "0.75rem", color: "oklch(0.72 0.12 80)", textDecoration: "none" }}
+                >
+                  <Linkedin size={16} aria-hidden="true" />
+                  <span>LinkedIn</span>
+                </a>
+                <a
+                  href="https://www.instagram.com/immunasina/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Immunasina on Instagram"
+                  className="inline-flex items-center gap-2 transition-colors hover:text-[oklch(0.9_0.1_80)] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4"
+                  style={{ fontFamily: "'Lato', sans-serif", fontSize: "0.75rem", color: "oklch(0.72 0.12 80)", textDecoration: "none" }}
+                >
+                  <Instagram size={16} aria-hidden="true" />
+                  <span>Instagram</span>
+                </a>
+              </div>
               <p style={{ fontFamily: "'Lato', sans-serif", fontSize: "0.75rem", color: "oklch(0.50 0.02 60)", lineHeight: 1.6 }}>
                 {t("FOOTER.SHIPPING")}
               </p>
